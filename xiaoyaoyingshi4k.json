@@ -140,6 +140,7 @@
       },
       "timeout": 60
     },
+     {"key":"歌","name":"0️⃣歌","type":3,"api":"csp_kongbai","searchable":1,"changeable":0,"ext":{"commonConfig":"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json","siteUrl":["https://woog.nxog.eu.org","https://ogkk.nxog.eu.org","https://woog.430520.xyz"],"filter":"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"}},
         {
             "key": "多多",
             "name": "多多丨4K",
@@ -158,37 +159,7 @@
                 ]
             },
             "timeout": 60
-        },
-        {
-            "key": "至臻",
-            "name": "至臻丨4K",
-            "type": 3,
-            "api": "csp_PanWebShare",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "playerType": 1,
-            "changeable": 1,
-            "ext": {
-                "site": [
-                    "https://sp.zzzy.shop",
-                    "https://www.zhizhen8.click",
-                    "https://www.zhizhen1.top",
-                    "https://www.mihdr.top"
-                ]
-                }
-            },
-            {
-      "key": "金牌",
-      "name": "🥇逍遥｜金牌",
-      "type": 3,
-      "jar": "https://jihulab.com/yoursmile77/TVBox/-/raw/master/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4",
-      "api": "csp_Jpys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "7lj763gg402i7942483i93j6h95h84jil1g7i7"
-        }    
+        }   
     ],
     "lives": [
         {
