@@ -148,6 +148,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "playerType": 1,
       "changeable": 1,
       "ext": {
         "site": [
@@ -164,6 +165,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "playerType": 1,
       "changeable": 1,
       "ext": {
         "site": [
@@ -182,6 +184,7 @@
       "api": "csp_4KZhinan",
       "searchable": 1,
       "quickSearch": 1,
+      "playerType": 1,
       "filterable": 1,
       "timeout": 60
     },
