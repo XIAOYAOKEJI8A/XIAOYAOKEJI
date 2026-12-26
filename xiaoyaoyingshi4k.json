@@ -189,21 +189,18 @@
       "timeout": 60
     },
     {
-      "key": "泡沫",
-      "name": "泡沫 • 4K",
+      "key": "种子",
+      "name": "种子丨4K",
       "type": 3,
-      "api": "csp_Pomo",
+      "api": "csp_SeedHub",
       "searchable": 1,
       "playerType": 1,
-      "jar":"https://aly2.tuchuangyun.top/autoupload/g1b6f/20261213/0w4j/0X0/12130814.png;md5;2656d2c42dbc2c3a6e0fa432b688375c",
-      "quickSearch": 1,
+      "quickSearch": 0,
       "ext": {
         "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
+          "https://seedog.cc",
+          "https://seeduck.cc",
+          "https://hubdog.cc"
         ]
       },
       "timeout": 60
