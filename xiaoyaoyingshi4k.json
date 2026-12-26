@@ -189,12 +189,11 @@
       "timeout": 60
     },
     {
-      "key": "搬运",
-      "name": "搬运 • 4K",
+      "key": "移动",
+      "name": "移动 • 4K",
       "type": 3,
-      "api": "csp_BanYunDao",
+      "api": "csp_Yidong4K",
       "searchable": 1,
-      "jar":"https://aly2.tuchuangyun.top/autoupload/g1b6f/20261213/0w4j/0X0/12130814.png",
       "quickSearch": 1,
       "timeout": 60
     },
