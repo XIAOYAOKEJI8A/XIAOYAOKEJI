@@ -13,18 +13,7 @@
       "quickSearch": 1,
       "jar":"https://ncstatic.clewm.net/rsrc/2026/1212/17/4ce0ba7d7e9c43b19dfc5418a03214c0.png",
       "changeable": 1
-    },
-       {
-            "key": "裤佬荐片JS",
-            "name": "✨逍遥丨荐片",
-            "type": 3,
-            "api": "https://mpimg.cn/down.php/16ba56f7ddd38134bb0725ad63f1f72b.js",
-            "style": {
-                "type": "rect",
-                "ratio": 1.33
-  }
-  }
-  }
+    }
   ],
   "lives": [
 
