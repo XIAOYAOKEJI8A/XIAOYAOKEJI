@@ -189,17 +189,12 @@
       "timeout": 60
     },
     {
-      "key": "卡卡",
-      "name": "卡卡 • 4K",
+      "key": "搬运",
+      "name": "搬运 • 4K",
       "type": 3,
-      "api": "csp_KKPan",
+      "api": "csp_BanYunDao",
       "searchable": 1,
-      "quickSearch": 0,
-      "playerType": 1,
-      "filterable": 0,
-      "style": {
-        "type": "list"
-      },
+      "quickSearch": 1,
       "timeout": 60
     },
         {
